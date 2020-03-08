@@ -1,4 +1,4 @@
-# Aantekeningen week 4 Backend
+# Aantekeningen week 3 Backend
 
 `<% Deze regel is JavaScript %>`
 
@@ -97,4 +97,43 @@ Redirect? Middlewares?
 
 https://www.sitepoint.com/forms-file-uploads-security-node-express/
 Zoek hierop even met **cmd + f: Dealing with Forms in Express**
+
+## Deel 2
+
+Backend week 5
+
+**File **
+
+`Install: multer`.
+Maakt makkelijk om vanuit client bestand te sturen naar de server. Is voor gebruikers om een file te uploaden.
+
+In mapje static: upload/ map aanmaken.
+
+Bij bestand doe je ook nog een: `enctype=”multipart/form-data`
+`Accept=”image/*”` in input file.
+
+
+Voor de file, in de form html tag: `enctype="multipart/form-data"`
+
+Bovenaan bij require: `const multer = require('multer');`
+
+Daaronder: `const upload = multer({dest: 'static/upload/' })`
+
+In ejs profile bestand kan je bv dit erin zetten:   `<h2><%= voornaam %>, <span>24</span></h2>`
+Dat kan omdat hij dan de voornaam uit die array pakt.
+
+
+## Vragen:
+* _locals: [Object: null prototype] {},
+Als ik console.log(user) doe, als het formulier helemaal ingevuld is, dan krijg ik dit te zien + alles wat ingevuld is.
+
+* Terugknop doet het nog niet, hoe krijg ik dit voor elkaar?
+
+* `<label>Hi <%= userName %>, wat is je voornaam?` – Werkt niet op de voornaam pagina, hoe kan dat? `userName undefined` staat er.
+* Ik mis een img tag in mn html form, ik weet niet zo goed hoe ik verder moet, zodat je de afbeelding ook daadwerkelijk gaat zien.
+
+**O.a. nog doen:**
+* Leeftijd uitrekenen en laten zien bij mijn_profiel.
+* Locatie toevoegen opzoeken.
+
 
