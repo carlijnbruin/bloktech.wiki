@@ -171,3 +171,73 @@ Als je een `addEventListener` aanmaakt, moet je ‘m ook weer afsluiten.
 **`=>` is een function.**
 
 `setTimeout`, voert de functie pas uit na .. mili sec. De rest van de code gaat hij wel alweer uitvoeren, alles onder die functie. 
+
+# Week 5
+
+## Looping:
+
+Een stuk code blijven herhalen, tot dat het aan een bepaalde conditie voldaan is, dus ‘false’ is.
+
+## Prototypes in JavaScript:
+
+Zonder prototypes:
+<img width="642" alt="Schermafbeelding 2020-03-20 om 12 22 02" src="https://user-images.githubusercontent.com/59669604/77159333-6bdcc500-6aa5-11ea-9dcc-959beb7fb124.png">
+
+Met prototypes:
+<img width="639" alt="Schermafbeelding 2020-03-20 om 12 22 43" src="https://user-images.githubusercontent.com/59669604/77159373-844cdf80-6aa5-11ea-8f6b-a53a4e4b1b9e.png">
+
+Prototypes kan je op meerdere plaatsen gebruiken, zoals te zien is bij het tweede voorbeeld met een prototype. Automatisch zet hij dan bij de age 15 neer, zoals bij het prototype daarboven is aangegeven, door dit aan elkaar te koppelen middels de variabele + age.
+
+<img width="640" alt="Schermafbeelding 2020-03-20 om 12 23 39" src="https://user-images.githubusercontent.com/59669604/77159435-a6466200-6aa5-11ea-92f4-329990ad35ab.png">
+
+Dit prototype kan je ook weer aanpassen, bv doormiddel van dit:
+
+<img width="639" alt="Schermafbeelding 2020-03-20 om 12 24 25" src="https://user-images.githubusercontent.com/59669604/77159501-c1b16d00-6aa5-11ea-8f96-83b3c0950bf7.png">
+
+Het wordt gebruikt voor 2 redenen:
+- om properties en methods te vinden van een object. Je hoeft maar functie te maken die gebruikt kan worden voor alle objecten.
+- to implement inheritance in JavaScript.
+
+D.m.v. __proto__ kan je ook linken naar het prototype, vanuit een andere variabele bv.
+Bron: https://www.tutorialsteacher.com/javascript/prototype-in-javascript
+
+Verandering in het object prototype is dus zichtbaar voor alle objecten door prorotype chaining, tenzij de eigenschappen en methode’s onderworpen door deze veranderingen worden overschreden verderop de prototype chain. Dit voorziet een vrij krachtig althans potentieel gevaarlijk mechanisme om het gedrag van een object te overschrijden of aan te vullen. Er zijn meerdere methode’s die je kan gebruiken, deze zijn ook allemaal te lezen op onderstaande website.
+
+Bron: goede website voor uitleg: https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Object/prototype
+
+## Hoisting:
+
+Functies en variabelen zijn hoisted. Hoisting is het gedrag in JavaScript waarbij declaraties naar het begin van een scope verplaats worden (globale scope of de scope van de huidige functie). Dit betekent dat je een functie of een variabele kan gebruiken vooraleer ze gedeclareerd is. Of te wel: een functie of een variabele kan geclareerd worden nadat ze al is gebruikt. 
+
+Bron: https://developer.mozilla.org/nl/docs/Glossary/Hoisting
+
+<img width="903" alt="Schermafbeelding 2020-03-20 om 12 25 46" src="https://user-images.githubusercontent.com/59669604/77159589-f1f90b80-6aa5-11ea-934d-457c671d9958.png">
+
+## Higher Order Functions:
+
+Higher-order functions are functions that take other functions as arguments or return functions as their results. Het zijn dus functies die een andere functie als argument hebben (ook wel callback function genoemd, want het is called back door de higher-order function, dit wordt heel vaak gebruikt bij JavaScript) of een functie die een functie returnt als het result.
+
+Voorbeeld:
+<img width="879" alt="Schermafbeelding 2020-03-20 om 12 27 07" src="https://user-images.githubusercontent.com/59669604/77159696-21a81380-6aa6-11ea-8d4b-98d4ad098990.png">
+
+Higher-order functions zorgt ervoor dat je simpeler en een meer elegante code schrijft. Het is korter en verminderds bugs en maakt het makkelijker om te lezen en te begrijpen. Zorgt ervoor dat je beter code kan schrijven. 
+
+Zonder de higher-order function zou het er zo uitzien:
+<img width="880" alt="Schermafbeelding 2020-03-20 om 12 27 52" src="https://user-images.githubusercontent.com/59669604/77159758-3c7a8800-6aa6-11ea-9f87-adebc79ae8d1.png">
+
+Bron:
+https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b
+Nog bekijken: https://eloquentjavascript.net/05_higher_order.html
+
+## Closures:
+De combinatie van een samen gebundelde functie samen, met referenties naar de surrounding state. Het geeft je toegang tot een outer function’s scope van een inner functie. 
+
+<img width="893" alt="Schermafbeelding 2020-03-20 om 12 29 53" src="https://user-images.githubusercontent.com/59669604/77159885-8499aa80-6aa6-11ea-9b4e-d774462c59e6.png">
+
+<img width="331" alt="Schermafbeelding 2020-03-20 om 12 31 10" src="https://user-images.githubusercontent.com/59669604/77159971-b3178580-6aa6-11ea-8020-6a9e45985ac3.png">
+
+Bron: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+
+
+
+
