@@ -1,5 +1,4 @@
-**Job story:**
-Wanneer ik opzoek ga naar een date, wil ik mij kunnen registreren op een datingssite en een profiel aanmaken, zodat ik in contact kan komen met andere singles en zij met mij.
+![david-ballew-d6xtir5hf4M-unsplash](https://user-images.githubusercontent.com/59669604/77157514-cd9b3000-6aa1-11ea-86a3-2d1da5461bfb.jpg)
 
 **Moscow method** (Van must-have small functionalities, naar won’t have)
 
