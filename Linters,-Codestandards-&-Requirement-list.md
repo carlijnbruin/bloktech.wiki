@@ -1,6 +1,4 @@
-# Project Tech Week 4
-
-## Linting
+## Linters
 
 **Wat is linting?**
 
