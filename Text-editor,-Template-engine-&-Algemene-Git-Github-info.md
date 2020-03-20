@@ -1,5 +1,3 @@
-# Project Tech week 5
-
 ## Gekozen text editor
 
 De redenen waarom ik voor Atom heb gekozen zijn:
