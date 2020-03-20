@@ -1,3 +1,5 @@
+# Welkom op mijn Wiki!
+
 ![james-pond-26vBUtlufFo-unsplash](https://user-images.githubusercontent.com/59669604/77152732-cd4a6700-6a98-11ea-866e-e90247dfbb61.jpeg)
 
 Op deze pagina zijn mijn aantekeningen en uitgevoerde opdrachten te vinden van alle vakken van blok Tech.
