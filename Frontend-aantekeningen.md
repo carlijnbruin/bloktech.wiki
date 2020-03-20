@@ -1,4 +1,4 @@
-# Frontend week 1
+# Week 1
 
 Tekst editor: VSCode
 
@@ -96,3 +96,76 @@ JavaScript wacht niet tot die 1 sec voorbij is om wat te doen.
 maken. https://github.com/cmda-bt/fe-course-19-20/blob/master/week-2.md
 
 Notion is ook een handige app voor notities met codes etc.
+
+# Week 2
+
+`getElementByTagName h1` bv.
+
+**recursion**:
+een call naar zichzelf
+end state/condition
+
+vb:
+`funtion recur(data, tries) {`
+	`if(tries ===10){`
+		`return data;`
+`}`
+
+`If(!data){`
+	`Data =[];`
+`}`
+
+`Data.push(tries);`
+
+`return recur(data,tries+1);`
+`}`
+
+## Job story
+
+Wanneer ik opzoek ga naar een date, wil ik mij kunnen registreren op een datingssite en een profiel aanmaken, zodat ik in in contact kan komen met andere singles en zij met mij.
+
+**Progressive enhancement**
+
+**HTML:**
+Gebruiker kan zich registreren en een profiel aanmaken en kan in een lijst profielen van anderen zien. Formulier maken en verzenden. STRUCTUUR
+
+**CSS:**
+Gebruiker kan zich door de toegangelijke lay out registreren en een profiel aanmaken en kan swipen door andere profielen heen. LAY OUT
+
+**JavaScript:**
+Gebruiker kan zich door de toegangelijke lay out registreren, een profiel aanmaken en deze bewerken en kan swipen door andere profielen heen. Validatie op wachtwoord, te kort bv. Als je ergens bij slide, dat je dan andere profielen krijgt. Je eigen avatar maken bv.
+Validatie doen met backend en met frontend dat je de UX er beter van maak, zoals email al in gebruik, etc etc. Helpt om data uit databases te halen. GEDRAG
+
+# Week 3
+
+## Ik heb al het lees huiswerk van Frontend uitgeprint en gelezen!! Ik heb het uitgeprint en heb de belangrijke dingen daarvan onderstreept, waardoor ik het later terug kan kijken. Dit werkt voor mij beter om te leren dan dat ik nog weer apart aantekeningen hierover ga schrijven.
+
+Elke button heeft een event, als je erop klikt, vuurt hij een event af. **Geen onclick gebruiken, maar click.**
+
+`Document.getElementById(‘test-button’)`
+`Document.addEventListener(‘click’, function(event) {`
+	`Console.log(event)`
+`}`
+
+Die event geeft ook aan of je een muis hebt gebruikt of touch.
+
+`Window.addEventListener(‘click’, function(event){`
+	`Console.log(‘window: ‘, event);`
+
+Dit is op het **window object**, dus op t hele object, als je op een window klikt. Daarmee kan je zien waarop je klikt in het window. Dus dit is niet enkel op de button. Is handig als je pop-ups hebt. Als je niet op de modal (pop-up) klikt, maar ergens anders in de window, sluit hij. 
+
+**Target.**
+
+**Key up **is als je toets loslaat, **key down** als je toets indrukt.
+
+`Remove eventListener` is belangrijk, anders blijft ie maar doorgaan. functie maken, moet erbij, anders slaat hij die oude reference nog op in het geheugen en blijft hij alsnog doorgaan.
+
+`Function onEventClick(event){`
+	`Console.log(event)`
+`}`
+
+Als je een `addEventListener` aanmaakt, moet je ‘m ook weer afsluiten.
+
+**`=>` is een function.**
+
+`setTimeout`, voert de functie pas uit na .. mili sec. De rest van de code gaat hij wel alweer uitvoeren, alles onder die functie. 
