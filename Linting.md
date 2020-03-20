@@ -1,3 +1,5 @@
+<img width="1280" alt="Schermafbeelding 2020-03-20 om 11 53 09" src="https://user-images.githubusercontent.com/59669604/77157322-67aea880-6aa1-11ea-88c6-99df61057919.png">
+
 **Wat is linting?**
 
 Lint is een programma die je kan gebruiken in je Tekst Editor, in mijn geval in **Atom**, om je code consistent te maken en om errors op te sporen. Het checkt dus je code op programmatic errors, bugs, stylistic errors en suspicious constructs. Als je bijvoorbeeld een semicolon ; mist, zie je dat gelijk. Je ziet dan waar de error zit en moet dit dan zelf aanpassen.
