@@ -1,3 +1,5 @@
+![caspar-camille-rubin-fPkvU7RDmCo-unsplash](https://user-images.githubusercontent.com/59669604/77158422-93cb2900-6aa3-11ea-80b8-96c5d597e89b.jpg)
+
 ## Gekozen text editor
 
 De redenen waarom ik voor Atom heb gekozen zijn:
