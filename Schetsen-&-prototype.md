@@ -1,3 +1,5 @@
+![jason-coudriet-dc80wb2nRHk-unsplash](https://user-images.githubusercontent.com/59669604/77157633-0e934480-6aa2-11ea-8c36-a8d59d8d59d3.jpg)
+
 # Write, sketch and design
 
 Eerst heb ik een aantal losse schetsen gemaakt vanuit de styleguides die ik heb gemaakt van andere datingapps. Hieruit heb ik inspiratie opgedaan. Ook heb ik mijzelf aangemeld op een datingssite (onder een andere naam ;)), om te kijken hoe het inlog proces verloopt. Hieronder zijn mijn losse schetsen te vinden.
