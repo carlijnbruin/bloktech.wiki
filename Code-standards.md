@@ -1,3 +1,5 @@
+![maxwell-nelson-taiuG8CPKAQ-unsplash](https://user-images.githubusercontent.com/59669604/77156413-9deb2880-6a9f-11ea-97d2-852a69fe7a9c.jpg)
+
 **JavaScript**
 * Gebruik altijd parentheses in blokken {} en altijd een semicolon om af te sluiten;
 * Gebruik bij comparison operators zoveel mogelijk `===` (3 stuks) om errors te vermijden.
