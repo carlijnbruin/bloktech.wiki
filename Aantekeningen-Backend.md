@@ -1,3 +1,5 @@
+![david-travis-5bYxXawHOQg-unsplash](https://user-images.githubusercontent.com/59669604/77155852-7778bd80-6a9e-11ea-9e66-b0526de197e6.jpg)
+
 # Week 1
 
 (deel van backend aantekeningen staan ook onder Project Tech aantekeningen van deze week)
