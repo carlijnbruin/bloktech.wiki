@@ -1,7 +1,3 @@
-# Jobstory
-
-Wanneer ik opzoek ga naar een date, wil ik mij kunnen registreren op een datingssite en een profiel aanmaken, zodat ik in in contact kan komen met andere singles en zij met mij.
-
 # Write, sketch and design
 
 Eerst heb ik een aantal losse schetsen gemaakt vanuit de styleguides die ik heb gemaakt van andere datingapps. Hieruit heb ik inspiratie opgedaan. Ook heb ik mijzelf aangemeld op een datingssite (onder een andere naam ;)), om te kijken hoe het inlog proces verloopt. Hieronder zijn mijn losse schetsen te vinden.
