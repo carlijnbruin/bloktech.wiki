@@ -57,6 +57,10 @@ Je github repository is een remote. Staat op de server, niet op je laptop. Wil j
 ## Job story
 Wanneer ik opzoek ga naar een date, wil ik mij kunnen registreren op een datingssite en een profiel aanmaken, zodat ik in in contact kan komen met andere singles en zij met mij.
 
+## Homework
+Github code van step a en b:
+Y2FybGlqbmJydWluCg==
+
 # Week 3
 
 **Vragen voor de les:**
