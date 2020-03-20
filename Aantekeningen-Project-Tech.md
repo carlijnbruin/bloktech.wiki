@@ -1,3 +1,5 @@
+![david-travis-5bYxXawHOQg-unsplash](https://user-images.githubusercontent.com/59669604/77155852-7778bd80-6a9e-11ea-9e66-b0526de197e6.jpg)
+
 # Week 2
 
 **Command line** in de terminal (CLI), interacten met je computer, commando’s intypen.
