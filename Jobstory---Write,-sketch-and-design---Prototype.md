@@ -21,9 +21,3 @@ De schetsen heb ik omgezet in Adobe XD, zodat ik het mooi kon stylen. Zo kon ik 
 Adobe XD prototype: https://xd.adobe.com/view/c7c9001d-8a93-4ec3-5450-089361167d3f-b1f8/
 
 <img width="1280" alt="Schermafbeelding 2020-02-23 om 11 21 20" src="https://user-images.githubusercontent.com/59669604/75110468-bc8c0a00-562e-11ea-9ef1-eb7009aa640e.png">
-
-# Static website
-
-Dit is de smartphone app die ik heb gemaakt met HTML en CSS.
-
-https://carlijnbruin.github.io/bloktech/matchie_datingapp/
