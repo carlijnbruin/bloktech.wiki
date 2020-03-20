@@ -1,3 +1,5 @@
+<img width="975" alt="Schermafbeelding 2020-03-20 om 12 05 07" src="https://user-images.githubusercontent.com/59669604/77158176-10113c80-6aa3-11ea-979b-4332494c98b0.png">
+
 # Styleguides onderzoek datingssites
 
 ## Tinder
