@@ -1,5 +1,5 @@
 ## Closures:
-De combinatie van een samen gebundelde functie samen, met referenties naar de surrounding state. Het geeft je toegang tot een outer function’s scope van een inner functie. 
+De combinatie van een samen gebundelde functie, met referenties naar de surrounding state. Het geeft je toegang tot een outer function’s scope van een inner functie. 
 
 <img width="893" alt="Schermafbeelding 2020-03-20 om 12 29 53" src="https://user-images.githubusercontent.com/59669604/77159885-8499aa80-6aa6-11ea-9b4e-d774462c59e6.png">
 
