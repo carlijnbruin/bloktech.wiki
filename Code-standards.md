@@ -39,7 +39,7 @@
 
 
 **Algemeen**
-* Downloadt ESlint, zoals hierboven is beschreven.
+* Downloadt ESlint, zoals in mijn wiki onder Linting is beschreven.
 * Gebruik 1 of indien nodig voor de leesbaarheid 2 enters, tussen stukken code. 
 * Gebruik geen whitespaces in de de namen van je files en bestanden. Gebruik daarvoor bijvoorbeeld een underscore _.
 * Plaats de volgende files in je .gitignore file: node_modules/ .DS_Store .env.
