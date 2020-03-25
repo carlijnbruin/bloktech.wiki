@@ -48,7 +48,9 @@
 * Gebruik waar nodig comments, schrijf ze kort, maar krachtig en update ze als je iets veranderd in je code. Om onderdelen goed te onderscheiden van elkaar, kan je ook een blok met comments gebruiken, zoals:
 
 `/***********************/`
+
 `/********* GET *********/                         //Request a resource, server die stuurt data naar de client`
+
 `/***********************/`
 
 * Gebruik telkens 1 tab, om te nesten, niet meer.
