@@ -45,7 +45,7 @@
 * Plaats de volgende files in je .gitignore file: node_modules/ .DS_Store .env.
 * Gebruik EJS als template.
 * Hou CSS, JS en HTML gescheiden van elkaar. Zeer belangrijk!
-* Gebruik waar nodig comments, schrijf ze kort, maar krachtig en update ze als je iets veranderd in je code. Om onderdelen goed te onderscheiden van elkaar, kan je ook een blok met comments gebruiken, zoals:
+* Gebruik waar nodig comments, schrijf ze kort, maar krachtig en update ze als je iets veranderd in je code. Om onderdelen goed te onderscheiden van elkaar, kan je ook een blok met comments gebruiken, zoals (zonder de enters ertussen:
 
 `/***********************/`
 
