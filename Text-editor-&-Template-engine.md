@@ -20,4 +20,4 @@ Je kan met Atom dus je hele pagina naar eigen smaak customizen, door allerlei pa
 
 ## Gekozen template engine
 
-Ik heb ervoor gekozen om EJS templating te gebruiken voor backend. 
+Ik heb ervoor gekozen om EJS templating te gebruiken voor backend. Deze template engine is sterk aangeraden door onze Backend leraar en het lijkt veel op HTML, wat prettig werkt, omdat je hier ook in je client mee werkt. 
