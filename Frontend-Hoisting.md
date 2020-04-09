@@ -7,7 +7,9 @@ Hoisting gebeurd automatisch en dat komt omdat JavaScript eigenlijk 2 keer door 
 _Voorbeeld:_
 
 `Var a = “first”;`
+
 `Var b = “second”;`
+
 `Var c = “third”;`
 
 Dus hij pakt var a, b en c uit de code en voordat hij iets laat zien in de browser, stopt hij ze bovenin de website, on top of the file. Je kan de code dan altijd overal vanuit de code pakken.
@@ -15,12 +17,15 @@ Dus hij pakt var a, b en c uit de code en voordat hij iets laat zien in de brows
 _Als je bv dit doet: _
 
 `Var a = “first”;`
+
 `Var b = “second”;`
+
 `Var c = “third”;`
 
 `Console.log(d);`
 
 `Var d = ‘fourth’;`
+
  `// undefined`
 
 Dan krijg je undefined, omdat hij var d niet kan vinden en er geen value in zit. Omdat de variabele een value krijgt ‘na’ de console.log.
@@ -28,13 +33,17 @@ Dan krijg je undefined, omdat hij var d niet kan vinden en er geen value in zit.
 _Indien je dit bv doet, doet hij het wel goed:_
 
 `Var a = “first”;`
+
 `Var b = “second”;`
+
 `Var c = “third”;`
+
 `d = ‘fourth’;`
 
 `Console.log(d);`
 
 `Var d;`
+
  `// fourth`
 
 Dit komt door hoisting.
@@ -46,9 +55,13 @@ _Voorbeeld:_
 `Console.log(example());`
 
 `Function example(){`
+
 	`Var a = 10;`
+
 	`Return a;`
+
 `}`
+
 `//10 (= een names function)`
 
 In dit geval kan het dus wel, dat hij 10 teruggeeft! Dit komt omdat hij de function uit de code haalt en het boven in de file/browser plaatst, zodat je het op elke plaats in de code kan gebruiken, omdat het gehoisted is.
