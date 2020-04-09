@@ -1,0 +1,94 @@
+# Scoping
+
+## Global scope (in de root van de file):
+
+`Var number = 10;`
+
+`Function calc() {`
+
+	`Return number;`
+
+`}`
+
+`Console.log(calc());`
+
+`//10`
+
+Of
+
+`Console.log(number);`
+
+`//10`
+
+
+## Local scope (in een functie, is alleen te bereiken binnen de functie, dus dan moet je de functie aanroepen):
+
+`Function calc() {`
+
+	`Var number = 10;`
+
+	`Return number;`
+
+`}`
+
+`Console.log(number);`
+
+`// undefined`, want console.log staat buiten de function en dan kan hij de number dus niet oproepen.
+
+Maar als je `console.log(calc())` doet
+
+`// 10`
+
+Bron: https://www.youtube.com/watch?v=hTU1OSbnov8&list=TLPQMDcwNDIwMjA4GsLE2MSqTQ&index=1 
+
+## Block scope 
+
+Als je bv. Een conditional statement of loops, wat daarin zit, binnen de curly brackets, is een block scope.
+
+`If() {`
+
+	`Block scope`
+
+`} else{`
+
+	`Block scope`
+
+`}`
+
+Bij een block statement heb je wel toegang tot wat er tussen de brackets zit, dus toegang tot de block statement. Je hebt dus toegang tot een variabele binnen deze conditional statement, net zoals bij een loop en dat soort dingen.
+
+_Voorbeeld:_
+
+`If (1 == 1) {`
+
+	`Var a = 10;`
+
+`}`
+
+`Console.log(a);`
+
+`// 10`
+
+## Function scope 
+
+De scope die binnen de curly brackets van een function zit. Dus een local scope van die specifieke function. Zit altijd binnen een functie.
+
+## Let en const
+
+Const kan je later niet veranderen, let wel. De leraar heeft gezegd dat je zoveel mogelijk const moet gebruiken. Const heeft altijd een capslock naam.
+
+_Voorbeeld:_
+
+`Const EXAMPLE = 10;`
+
+`EXAMPLE = 20;`
+
+`//error`
+
+**Nadelen van global scope:**
+
+* Als je meerdere functies heb kan je niet dezelfde global variabele naam gebruiken. Elke variabele moet dan een andere naam hebben. In elke functie kan je wel een soort van zelfs local variabele hebben.
+
+* Neemt meer space in van de browser, more resource heavy. Bij local scopes heb je enkel die bepaalde ruimte van de function nodig, wanneer de functie aangeroepen wordt, van alles wat daarin staat = less recource heavy.
+
+Bron: https://www.youtube.com/watch?v=aK_nuUAdr8E&list=TLPQMDcwNDIwMjA4GsLE2MSqTQ&index=2
