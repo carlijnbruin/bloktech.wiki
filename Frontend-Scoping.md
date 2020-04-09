@@ -1,3 +1,5 @@
+https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/ NOG NAAR KIJKEN
+
 # Scoping
 
 ## Global scope (in de root van de file):
