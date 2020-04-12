@@ -5,33 +5,29 @@ Als een functie niet in een object staat, dan refereert het naar een global obje
 
 Voorbeeld:
 
-`Const video = {`
+```
+Const video = {
+        Title: ‘a’,
 
-	`Title: ‘a’,`
+        Play() {
+               Console.log(this);
+        }
+};
 
-	`Play() {`
-
-		`Console.log(this);`
-
-	`}`
-
-`};`
-
-`Video.play();`
-
-`// {title: ‘a’, play: f)`
+Video.play();
+// {title: ‘a’, play: f)
+```
 
 Omdat play een functie is in een object, refereert this naar dat object zelf. Als je bv dit toevoegt (onder de huidige functie buiten het object):
 
-`Video.stop = function() {`
+```
+Video.stop = function() {
+        Console.log(this);
+};
 
-	`Console.log(this);`
-
-`};`
-
-`Video.stop()`
-
-`// {title: ‘a’, play: f, stop: f)`
+Video.stop()
+// {title: ‘a’, play: f, stop: f)
+````
 
 En deze runt, dan heb je dezelfde uitkomst, omdat ‘stop’ refereert naar het video object. Je hebt er dan dus later in de code wat aan toegevoegd, namelijk: stop.
 
@@ -39,57 +35,43 @@ En deze runt, dan heb je dezelfde uitkomst, omdat ‘stop’ refereert naar het 
 
 Maar als we het gaan hebben over een global functie, dan zou het er zo uitzien:
 
-`Const video = {`
+```
+Const video = {
+        Title: ‘a’,
+	Play() {
+                Console.log(this);
+        }
+};
 
-	`Title: ‘a’,`
+Function Video() { 	//constructor
+        Console.log(this);
+}
 
-	`Play() {`
-
-		`Console.log(this);`
-
-	`}`
-
-`};`
-
-`Function Video() { 	//constructor`
-
-	`Console.log(this);`
-
-`}`
-
-`Video();`
-
-`// Window`
+Video();
+// Window
+```
 
 
 **Aanvulling daarop:**
 
+```
+Const video = {
+        Title: ‘a’,
+	Play() {
+	        Console.log(this);
+	}
+};
 
-`Const video = {`
+Function Video(title) { 	//constructor
+	This.title = title;
+	Console.log(this);
+}
 
-	`Title: ‘a’,`
+Const v = new Video(‘a’);
 
-	`Play() {`
-
-		`Console.log(this);`
-
-	`}`
-
-`};`
-
-`Function Video(title) { 	//constructor`
-
-	`This.title = title;`
-
-	`Console.log(this);`
-
-`}`
-
-`Const v = new Video(‘a’);`
-
-`Video();`
-
-`// Video {title: ‘a’}`
+Video();
+// Video {title: ‘a’}
+```
 
 **New** betekent dat het een nieuw object maakt {}. Daarin geef je in dit geval een title mee en deze vul je met de parameter van de constructor Video. Je voegt de title property toe aan dit lege object. Een regular function, refereert dus altijd als global (window, global). Een functie in object als object (obj).
 
