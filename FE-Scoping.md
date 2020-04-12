@@ -4,7 +4,7 @@ https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/ NOG N
 
 ## Global scope (in de root van de file):
 
-```
+``` ruby
 Var number = 10;
 
 Function calc() {
@@ -17,7 +17,7 @@ Console.log(calc());
 
 Of
 
-```
+``` ruby
 Console.log(number);
 //10
 ```
@@ -25,7 +25,7 @@ Console.log(number);
 
 ## Local scope (in een functie, is alleen te bereiken binnen de functie, dus dan moet je de functie aanroepen):
 
-```
+``` ruby
 Function calc() {
 	Var number = 10;
 	Return number;
@@ -47,7 +47,7 @@ Bron: https://www.youtube.com/watch?v=hTU1OSbnov8&list=TLPQMDcwNDIwMjA4GsLE2MSqT
 
 Als je bv. Een conditional statement of loops, wat daarin zit, binnen de curly brackets, is een block scope.
 
-```
+``` ruby
 If() {
 	Block scope
 } else{
@@ -59,7 +59,7 @@ Bij een block statement heb je wel toegang tot wat er tussen de brackets zit, du
 
 _Voorbeeld:_
 
-```
+``` ruby
 If (1 == 1) {
 	Var a = 10;
 }
@@ -78,7 +78,7 @@ Const kan je later niet veranderen, let wel. De leraar heeft gezegd dat je zovee
 
 _Voorbeeld:_
 
-```
+``` ruby
 Const EXAMPLE = 10;
 EXAMPLE = 20;
 //error
