@@ -1,7 +1,5 @@
 https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/ NOG NAAR KIJKEN
 
-# Scoping
-
 <img width="1000" alt="Schermafbeelding 2020-04-12 om 11 52 56" src="https://user-images.githubusercontent.com/59669604/79065917-2da58080-7cb4-11ea-861d-e7b9a9e4e527.png">
 
 ## Global scope (in de root van de file):
