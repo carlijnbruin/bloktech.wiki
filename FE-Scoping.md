@@ -76,7 +76,7 @@ De scope die binnen de curly brackets van een function zit. Dus een local scope 
 
 ## Let en const
 
-Const kan je later niet veranderen, let wel. De leraar heeft gezegd dat je zoveel mogelijk const moet gebruiken. Const heeft altijd een capslock naam.
+Const kan je later niet veranderen, let wel. De leraar heeft gezegd dat je zoveel mogelijk const moet gebruiken.
 
 _Voorbeeld:_
 
@@ -102,15 +102,15 @@ Voorbeeld in mijn individuele project:
 // bron: https://stackoverflow.com/questions/21336881/how-to-get-the-age-from-input-type-date-using-html-js
 
 function submitBday(){
-  var stringDate = "Jouw verjaardag is op: ";
-  var bdateInput = document.getElementById('bday').value;
-  var bday = +new Date(bdateInput);
+  const stringDate = "Jouw verjaardag is op: ";
+  let bdateInput = document.getElementById('bday').value;
+  let bday = +new Date(bdateInput);
   stringDate += bdateInput + ", jij bent " + ~~ ((Date.now() - bday) / (31557600000)) + ".";
-  var theBday = document.getElementById('resultBday');
+  const theBday = document.getElementById('resultBday');
   theBday.innerHTML = stringDate;
 };
 ```
-Hierbij gebruik ik local variables, omdat ik ze daarbuiten niet meer nodig heb, maar enkel bij de input type = date. Daardoor heeft het geen zin voor mij om bv. de var stringDate als global scope in mijn code te plaatsen, maar is local goed.
+Hierbij gebruik ik local variables, omdat ik ze daarbuiten niet meer nodig heb, maar enkel bij de `input type = date`. Daardoor heeft het geen zin voor mij om bv. de `const stringDate` als global scope in mijn code te plaatsen, maar is local goed. Je komt dus alleen bij deze variabele als je de functie submitBday aanroept.
 
 
 _Bron:_
