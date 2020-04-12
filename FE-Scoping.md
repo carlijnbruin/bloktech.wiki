@@ -6,38 +6,38 @@ https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/ NOG N
 
 ## Global scope (in de root van de file):
 
-`Var number = 10;`
+```
+Var number = 10;
 
-`Function calc() {`
+Function calc() {
+	Return number;
+}
 
-	`Return number;`
-
-`}`
-
-`Console.log(calc());`
-
-`//10`
+Console.log(calc());
+//10
+```
 
 Of
 
-`Console.log(number);`
-
-`//10`
+```
+Console.log(number);
+//10
+```
 
 
 ## Local scope (in een functie, is alleen te bereiken binnen de functie, dus dan moet je de functie aanroepen):
 
-`Function calc() {`
+```
+Function calc() {
+	Var number = 10;
+	Return number;
+}
 
-	`Var number = 10;`
+Console.log(number);
+// undefined
+```
 
-	`Return number;`
-
-`}`
-
-`Console.log(number);`
-
-`// undefined`, want console.log staat buiten de function en dan kan hij de number dus niet oproepen.
+want console.log staat buiten de function en dan kan hij de number dus niet oproepen.
 
 Maar als je `console.log(calc())` doet
 
@@ -49,29 +49,26 @@ Bron: https://www.youtube.com/watch?v=hTU1OSbnov8&list=TLPQMDcwNDIwMjA4GsLE2MSqT
 
 Als je bv. Een conditional statement of loops, wat daarin zit, binnen de curly brackets, is een block scope.
 
-`If() {`
-
-	`Block scope`
-
-`} else{`
-
-	`Block scope`
-
-`}`
+```
+If() {
+	Block scope
+} else{
+	Block scope
+}
+```
 
 Bij een block statement heb je wel toegang tot wat er tussen de brackets zit, dus toegang tot de block statement. Je hebt dus toegang tot een variabele binnen deze conditional statement, net zoals bij een loop en dat soort dingen.
 
 _Voorbeeld:_
 
-`If (1 == 1) {`
+```
+If (1 == 1) {
+	Var a = 10;
+}
 
-	`Var a = 10;`
-
-`}`
-
-`Console.log(a);`
-
-`// 10`
+Console.log(a);
+// 10
+```
 
 ## Function scope 
 
@@ -83,11 +80,11 @@ Const kan je later niet veranderen, let wel. De leraar heeft gezegd dat je zovee
 
 _Voorbeeld:_
 
-`Const EXAMPLE = 10;`
-
-`EXAMPLE = 20;`
-
-`//error`
+```
+Const EXAMPLE = 10;
+EXAMPLE = 20;
+//error
+```
 
 **Nadelen van global scope:**
 
