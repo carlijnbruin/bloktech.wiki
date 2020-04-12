@@ -134,3 +134,4 @@ _Bron:_
 * mmtuts. (2018a). 17: Let and Const Variables | JavaScript Block Scope and Function Scope | JavaScript Tutorial [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=aK_nuUAdr8E&list=TLPQMDcwNDIwMjA4GsLE2MSqTQ&index=2
 * mmtuts. (2018a). 16: JavaScript Scopes | Local Scope and Global Scope in JavaScript | JavaScript Tutorial | mmtuts [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=hTU1OSbnov8&t=1s
 * Afbeelding: https://medium.com/better-programming/under-observation-variable-scoping-and-how-it-affects-your-program-9bcdf1b870f1
+* Event-handling. (2020, 29 januari). Geraadpleegd op 10 april 2020, van https://codesandbox.io/s/event-handling-ymvr9?file=/src/index.js:24-276
