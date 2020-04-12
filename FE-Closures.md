@@ -35,7 +35,6 @@ printName()
 
 **Hij pakt dus de meest recente value.**
 
- 
 **Nog een voorbeeld:**
 
 ```
