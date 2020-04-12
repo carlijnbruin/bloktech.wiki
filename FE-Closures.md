@@ -159,6 +159,10 @@ Hier heb ik ook een aantal global variabele gebruikt, de myButton, myText en cli
 
 <img width="288" alt="Schermafbeelding 2020-04-12 om 17 24 45" src="https://user-images.githubusercontent.com/59669604/79072679-97d51a00-7ce2-11ea-96b8-9b66c56e99dc.png">
 
+## Nog een voorbeeld:
+
+
+
 _Bron:_
  
 * Closures. (2020, 6 maart). Geraadpleegd op 5 april 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
