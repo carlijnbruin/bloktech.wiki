@@ -112,6 +112,11 @@ function submitBday(){
 ```
 Hierbij gebruik ik local variables, omdat ik ze daarbuiten niet meer nodig heb, maar enkel bij de `input type = date`. Daardoor heeft het geen zin voor mij om bv. de `const stringDate` als global scope in mijn code te plaatsen, maar is local goed. Je komt dus alleen bij deze variabele als je de functie submitBday aanroept.
 
+Stel dat ik toch ook global scopes uiteindelijk wil gebruiken, dan zou ik bv dit kunnen doen:
+
+`const btn = document.querySelector('button');`
+
+Zodat ik vanuit alle functies kan refereren naar de buttons. Vanuit elke functie kan ik hier dan bij.
 
 _Bron:_
 * mmtuts. (2018a). 17: Let and Const Variables | JavaScript Block Scope and Function Scope | JavaScript Tutorial [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=aK_nuUAdr8E&list=TLPQMDcwNDIwMjA4GsLE2MSqTQ&index=2
