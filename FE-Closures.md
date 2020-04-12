@@ -130,6 +130,30 @@ Je hebt nu 1 counter aangemaakt. Maar stel dat je nu twee keer `Rainbow()`; onde
 
 <img width="331" alt="Schermafbeelding 2020-03-20 om 12 31 10" src="https://user-images.githubusercontent.com/59669604/77159971-b3178580-6aa6-11ea-8020-6a9e45985ac3.png">
 
+## Hoe zou ik Closure in mijn job story kunnen toepassen?
+
+``` javascript
+function sayHello(name) { 
+    var greeting = "Hallo, " + name + "!"; 
+    var sayName = function() {
+        var welcome = greeting + " Welkom!";
+        console.log(greeting); 
+    };
+    return sayName; 
+}
+
+var sayMyName = sayHello("Carlijn");
+sayMyName(); 
+var sayMyName = sayHello("Arnold");
+sayMyName();  
+var sayMyName = sayHello("Heleen");
+sayMyName(); 
+
+// Hallo, Carlijn. Welkom!
+// Hallo, Arnold. Welkom!
+// Hallo, Heleen. Welkom!
+```
+
 _Bron:_
  
 * Closures. (2020, 6 maart). Geraadpleegd op 5 april 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
