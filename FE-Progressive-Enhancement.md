@@ -1,4 +1,4 @@
-<img width="678" alt="Schermafbeelding 2020-04-12 om 19 20 00" src="https://user-images.githubusercontent.com/59669604/79075383-cf4bc280-7cf2-11ea-989d-b97c331d5add.png">
+<img width="1000" alt="Schermafbeelding 2020-04-12 om 19 20 00" src="https://user-images.githubusercontent.com/59669604/79075383-cf4bc280-7cf2-11ea-989d-b97c331d5add.png">
 
 # Progressive Enhancement
 
