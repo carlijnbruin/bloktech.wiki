@@ -112,11 +112,23 @@ function submitBday(){
 ```
 Hierbij gebruik ik local variables, omdat ik ze daarbuiten niet meer nodig heb, maar enkel bij de `input type = date`. Daardoor heeft het geen zin voor mij om bv. de `const stringDate` als global scope in mijn code te plaatsen, maar is local goed. Je komt dus alleen bij deze variabele als je de functie submitBday aanroept.
 
-Stel dat ik toch ook global scopes uiteindelijk wil gebruiken, dan zou ik bv dit kunnen doen:
+Wat ik ook heb gedaan in mijn code is een optel counter, elke keer dat je op de button klikt of drukt:
 
-`const btn = document.querySelector('button');`
+``` javascript
+const myButton = document.getElementById("loveButton");
+const myText = document.getElementById("clickText");
 
-Zodat ik vanuit alle functies kan refereren naar de buttons. Vanuit elke functie kan ik hier dan bij.
+let clicked = 0;
+
+myButton.addEventListener("click", function handleClick() {
+  clicked++;
+  myText.innerText = `Je hebt ${clicked} keer op mij geklikt!`;
+});
+```
+
+Hier heb ik ook een aantal global variabele gebruikt, de myButton, myText en clicked variabele. Vanuit elke functie kan ik hier dan bij. Stel dat ik vaker de clicked variabele nodig zou hebben, dan kom ik hier zo bij, omdat hij global is.
+
+<img width="288" alt="Schermafbeelding 2020-04-12 om 17 24 45" src="https://user-images.githubusercontent.com/59669604/79072679-97d51a00-7ce2-11ea-96b8-9b66c56e99dc.png">
 
 _Bron:_
 * mmtuts. (2018a). 17: Let and Const Variables | JavaScript Block Scope and Function Scope | JavaScript Tutorial [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=aK_nuUAdr8E&list=TLPQMDcwNDIwMjA4GsLE2MSqTQ&index=2
