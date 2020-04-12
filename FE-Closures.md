@@ -6,7 +6,7 @@ De combinatie van een samen gebundelde functie, met referenties naar de surround
 
 **Voorbeeld:**
 
-``` ruby
+``` javascript
 Const myName = “Carlijn”
 
 Function printName() {
@@ -21,7 +21,7 @@ Elke scope heeft toegang tot alles buiten die scope.
 
 **Een ander voorbeeld:**
 
-``` ruby
+``` javascript
 let myName = “Carlijn” //let kan je de waarde later van veranderen
 
 Function printName() {
@@ -39,7 +39,7 @@ printName()
 
 **Nog een voorbeeld:**
 
-``` ruby
+``` javascript
 let myName = “Carlijn” //let kan je de waarde later van veranderen
 
 Function printName() {
@@ -61,7 +61,7 @@ Dit is een manier hoe je closures kan gebruiken, maar is niet de meest useful ma
 
 **Voorbeeld:**
 
-``` ruby
+``` javascript
 Function outerFunction(outerVariable) {
 	Const outer2 = ‘Hi’
 	Return function innerFunction(innerVariable) {
@@ -84,7 +84,7 @@ De innerFunction houdt telkens de outerFunction in de gaten. Ook wanneer hij is 
 
 **Nog een makkelijk voorbeeld van Closure:**
 
-``` ruby
+``` javascript
 Var passed = 3;
 Var addTo = function(){
 	Var inner = 2;
@@ -100,7 +100,7 @@ Door `dir`, kan je goed zien dat er een closure in de function zit, het geeft je
 
 **Voorbeeld van wat niet werkt:**
 
-``` ruby
+``` javascript
 Function rainbow(){
 	Unicorn();
 	Function Unicorn(){
@@ -114,7 +114,7 @@ Unicorn ();
 
 **Voorbeeld van wat wel werkt:**
 
-``` ruby
+``` javascript
 Function rainbow(){
 	Var counter = 0;
 	Function Unicorn(){
