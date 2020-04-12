@@ -83,7 +83,9 @@ Video();
 
 Context is dus gerelateerd aan objecten en het refereert naar een object waar een functie bij hoort. Met het keyword ‘this’ kan je refereren naar het object waar de functie bij hoort.  
 
-Een voorbeeld die ik zelf heb gemaakt is, doe toepasbaar is op mijn jobstory:
+## Hoe kan ik dit toepassen op mijn job story?
+
+Een voorbeeld die ik zelf heb gemaakt is, doe toepasbaar kan zijn op mijn jobstory:
 
 <img width="1280" alt="Schermafbeelding 2020-04-12 om 14 03 19" src="https://user-images.githubusercontent.com/59669604/79068385-cba24680-7cc6-11ea-8d9d-4375b7e71918.png">
 
