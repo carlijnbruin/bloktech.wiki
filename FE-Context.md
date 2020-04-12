@@ -7,7 +7,7 @@ Als een functie niet in een object staat, dan refereert het naar een global obje
 
 Voorbeeld:
 
-```
+``` ruby
 Const video = {
         Title: ‘a’,
 
@@ -22,7 +22,7 @@ Video.play();
 
 Omdat play een functie is in een object, refereert this naar dat object zelf. Als je bv dit toevoegt (onder de huidige functie buiten het object):
 
-```
+``` ruby
 Video.stop = function() {
         Console.log(this);
 };
@@ -37,7 +37,7 @@ En deze runt, dan heb je dezelfde uitkomst, omdat ‘stop’ refereert naar het 
 
 Maar als we het gaan hebben over een global functie, dan zou het er zo uitzien:
 
-```
+``` ruby
 Const video = {
         Title: ‘a’,
 	Play() {
@@ -56,7 +56,7 @@ Video();
 
 **Aanvulling daarop:**
 
-```
+``` ruby
 Const video = {
         Title: ‘a’,
 	Play() {
