@@ -4,103 +4,94 @@ De combinatie van een samen gebundelde functie, met referenties naar de surround
 
 **Voorbeeld:**
 
-`Const myName = “Carlijn”`
+```
+Const myName = “Carlijn”
 
-`Function printName() {`
+Function printName() {
+        Console.log(myName)
+}
 
-	`Console.log(myName)`
-`}`
-
-`printName()`
+printName()
+```
 
 Elke scope heeft toegang tot alles buiten die scope.
 
 
 **Een ander voorbeeld:**
 
-`let myName = “Carlijn” //let kan je de waarde later van veranderen`
+```
+let myName = “Carlijn” //let kan je de waarde later van veranderen
 
-`Function printName() {`
+Function printName() {
+	Console.log(myName)
+}
 
-	`Console.log(myName)`
+myName = “Arnold”
 
-`}`
+printName()
 
-`myName = “Arnold”`
-
-`printName()`
-
-`// Arnold`
+// Arnold
+```
 
 **Hij pakt dus de meest recente value.**
 
  
 **Nog een voorbeeld:**
 
-`let myName = “Carlijn” //let kan je de waarde later van veranderen`
+```
+let myName = “Carlijn” //let kan je de waarde later van veranderen
 
-`Function printName() {`
+Function printName() {
+	Console.log(myName)
+}
 
-	`Console.log(myName)`
+myName = “Arnold”
 
-`}`
+printName()
 
-`myName = “Arnold”`
+myName = “Heleen”
 
-`printName()`
+printName()
 
-`myName = “Heleen”`
-
-`printName()`
-
-`// Arnold Heleen`
+// Arnold Heleen
+```
 
 
 Dit is een manier hoe je closures kan gebruiken, maar is niet de meest useful manier. De meest useful manier van closures is **een functie in een functie**.
 
 **Voorbeeld:**
 
-`Function outerFunction(outerVariable) {`
+Function outerFunction(outerVariable) {
+	Const outer2 = ‘Hi’
+	Return function innerFunction(innerVariable) {
+		Console.log(‘Outer Variable: ‘ + outerVariable)
+		Console.log(‘Inner Variable: ‘ + innerVariable)
+		Console.log(outer2)
+	}
+}
 
-	`Const outer2 = ‘Hi’`
+Const newFunction = outerFunction(‘outside’)
 
-	`Return function innerFunction(innerVariable) {`
+newFunction(‘inside’)
 
-		`Console.log(‘Outer Variable: ‘ + outerVariable)`
-
-		`Console.log(‘Inner Variable: ‘ + innerVariable)`
-
-		`Console.log(outer2)`
-
-	`}`
-
-`}`
-
-`Const newFunction = outerFunction(‘outside’)`
-
-`newFunction(‘inside’)`
-
-`// Outer Variable: outside`
-
-`// Inner Variable: inside`
-
-`// Hi`
+// Outer Variable: outside
+// Inner Variable: inside
+// Hi
+```
 
 De innerFunction houdt telkens de outerFunction in de gaten. Ook wanneer hij is gestopt met executen. De return function in dit geval kijkt dus in de parent function, en kan const outer2 ook zien en console loggen. Hij komt daar dus ook bij. Alles in de outerfunction is beschikbaar in de innerfunction. Alles wat in een scope zit, heeft toegang tot wat er in de scopes daarbuiten zit, ook wanneer de outerfunction is gestopt met executing. 
 
 **Nog een makkelijk voorbeeld van Closure:**
 
-`Var passed = 3;`
+```
+Var passed = 3;
+Var addTo = function(){
+	Var inner = 2;
+	Return passed + inner;
+}
 
-`Var addTo = function(){`
-
-	`Var inner = 2;`
-
-	`Return passed + inner;`
-
-`}`
-
-`Console.dir(addTo);`
+Console.dir(addTo);
+```
 
 Door `dir`, kan je goed zien dat er een closure in de function zit, het geeft je extra informatie over de functie. Je kon ook doen `console.log(addTo());`, dan zou je 5 krijgen. Dit is ook een voorbeeld van Closure. Vanuit de inner function kan je alles van buiten de functie pakken, maar niet andersom. Vanuit de innerfunctie kijkt hij of het daar zit, zit het daar niet in, dan gaat hij naar een functie daarboven (parent functie bijv.), zit ie daar niet dan kijkt ie daar weer boven, etc etc, dus je gaat aldoor een stukje uit die scope vandaan, tot dat je de variabele vindt.
 
@@ -108,32 +99,28 @@ Door `dir`, kan je goed zien dat er een closure in de function zit, het geeft je
 
 **Voorbeeld van wat niet werkt:**
 
-`Function rainbow(){`
+Function rainbow(){
+	Unicorn();
+	Function Unicorn(){
+	}
+}
 
-	`Unicorn();`
+Unicorn ();
+```
 
-	`Function Unicorn(){`
-
-	`}`
-
-`}`
-
-`Unicorn ();` 
 (Dit kan niet! Want je komt niet in de innerscope. De function Unicorn komt wel bij de outer scopes, maar je kan niet vanuit de outer scopes, op deze manier, bij de inner function komen. Dus dit werkt niet. Unicorn () is out of scope.)
 
 **Voorbeeld van wat wel werkt:**
 
-`Function rainbow(){`
+```
+Function rainbow(){
+	Var counter = 0;
+	Function Unicorn(){
+	}
+}
 
-	`Var counter = 0;`
-
-	`Function Unicorn(){`
-
-	`}`
-
-`}`
-
-`Rainbow();`
+Rainbow();
+```
 
 Je hebt nu 1 counter aangemaakt. Maar stel dat je nu twee keer `Rainbow()`; onder de outer function zet, dan heb je twee counters aangemaakt! Dit komt dan in de memory te staan. Elke keer dat je de functie rainbow() aanroept, is er een nieuwe function unicorn() declared en defined. Hierdoor kan je ervoor zorgen dat function rainbow() niet aldoor hetzelfde doet en zich hetzelfde gedraagt, maar ook een keer anders, door het bv. andere parameters mee te geven. Elke keer als je dus een andere parameter meegeeft aan rainbow() reageert ie anders. 
 
