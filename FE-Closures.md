@@ -155,7 +155,7 @@ myButton.addEventListener("click", function handleClick() {
 });
 ```
 
-Hier heb ik ook een aantal global variabele gebruikt, de myButton, myText en clicked variabele. Vanuit elke functie kan ik hier dan bij. Stel dat ik vaker de clicked variabele nodig zou hebben, dan kom ik hier zo bij, omdat hij global is.
+Hier heb ik ook een aantal global variabele gebruikt, de myButton, myText en clicked variabele. Vanuit elke functie kan ik hier dan bij. Stel dat ik vaker de clicked variabele nodig zou hebben, dan kom ik hier zo bij, omdat hij global is. Vanuit de functie handleClick() kom ik bij de clicked variabele en myButton en myText variabele (global scoping), waardoor ik ze in de functie kan gebruiken.
 
 <img width="288" alt="Schermafbeelding 2020-04-12 om 17 24 45" src="https://user-images.githubusercontent.com/59669604/79072679-97d51a00-7ce2-11ea-96b8-9b66c56e99dc.png">
 
