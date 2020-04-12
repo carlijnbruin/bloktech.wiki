@@ -58,7 +58,7 @@ Function example(){
 	Var a = 10;
 	Return a;
 }
-//10 (= een names function)
+//10 (= een named function)
 ```
 
 In dit geval kan het dus wel, dat hij 10 teruggeeft! Dit komt omdat hij de function uit de code haalt en het boven in de file/browser plaatst, zodat je het op elke plaats in de code kan gebruiken, omdat het gehoisted is.
