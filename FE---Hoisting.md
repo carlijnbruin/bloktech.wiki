@@ -6,7 +6,7 @@ Hoisting gebeurd automatisch en dat komt omdat JavaScript eigenlijk 2 keer door 
 
 _Voorbeeld:_
 
-```
+``` ruby
 Var a = “first”;
 Var b = “second”;
 Var c = “third”;
@@ -16,7 +16,7 @@ Dus hij pakt var a, b en c uit de code en voordat hij iets laat zien in de brows
 
 _Als je bv dit doet: _
 
-```
+``` ruby
 Var a = “first”;
 Var b = “second”;
 Var c = “third”;
@@ -31,7 +31,7 @@ Dan krijg je undefined, omdat hij var d niet kan vinden en er geen value in zit.
 
 _Indien je dit bv doet, doet hij het wel goed:_
 
-```
+``` ruby
 Var a = “first”;
 Var b = “second”;
 Var c = “third”;
@@ -49,7 +49,7 @@ Dit komt door hoisting.
 
 _Voorbeeld:_
 
-```
+``` ruby
 Console.log(example());
 
 Function example(){
