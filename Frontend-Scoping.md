@@ -2,6 +2,8 @@ https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/ NOG N
 
 # Scoping
 
+<img width="1000" alt="Schermafbeelding 2020-04-12 om 11 52 56" src="https://user-images.githubusercontent.com/59669604/79065917-2da58080-7cb4-11ea-861d-e7b9a9e4e527.png">
+
 ## Global scope (in de root van de file):
 
 `Var number = 10;`
@@ -93,4 +95,7 @@ _Voorbeeld:_
 
 * Neemt meer space in van de browser, more resource heavy. Bij local scopes heb je enkel die bepaalde ruimte van de function nodig, wanneer de functie aangeroepen wordt, van alles wat daarin staat = less recource heavy.
 
-Bron: https://www.youtube.com/watch?v=aK_nuUAdr8E&list=TLPQMDcwNDIwMjA4GsLE2MSqTQ&index=2
+_Bron: _
+* mmtuts. (2018a). 17: Let and Const Variables | JavaScript Block Scope and Function Scope | JavaScript Tutorial [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=aK_nuUAdr8E&list=TLPQMDcwNDIwMjA4GsLE2MSqTQ&index=2
+* mmtuts. (2018a). 16: JavaScript Scopes | Local Scope and Global Scope in JavaScript | JavaScript Tutorial | mmtuts [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=hTU1OSbnov8&t=1s
+* Afbeelding: https://medium.com/better-programming/under-observation-variable-scoping-and-how-it-affects-your-program-9bcdf1b870f1
