@@ -1,5 +1,3 @@
-## Closures:
-
 <img width="800" alt="Schermafbeelding 2020-04-12 om 11 39 21" src="https://user-images.githubusercontent.com/59669604/79065646-562c7b00-7cb2-11ea-8f9f-edd8cbb8e64c.png">
 
 De combinatie van een samen gebundelde functie, met referenties naar de surrounding state. Het geeft je toegang tot een outer function’s scope van een inner functie. Dus het gebruik van variabele die buiten de functie staan, in een functie. (= Dus een variabele die buiten een functie staat, is beschikbaar binnen een functie.)
