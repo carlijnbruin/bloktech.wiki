@@ -11,20 +11,22 @@ Wanneer ik opzoek ga naar een date, wil ik mij kunnen registreren op een datings
 
 ## Wat heb ik hieraan gedaan?
 
-HTML is voor de structuur: 
+**HTML is voor de structuur: **
 Gebruiker kan zich stap voor stap registreren en een profiel aanmaken, waarbij de data van de gebruiker in de database wordt geplaats. Ook kan de gebruiker de data bewerken.
 
-CSS is voor de lay-out: 
+**CSS is voor de lay-out:** 
 Gebruiker kan zich door de toegankelijke lay out registreren en maakt daarmee een profiel aan.
 
-JavaScript is voor het gedrag (en fancy stuff): 
+**JavaScript is voor het gedrag (en fancy stuff): **
 Gebruiker kan zich door de toegangelijke lay out registreren, daarmee een profiel aanmaken en deze bewerken. Door middel van JavaScript krijg de gebruiker wat extra informatie, wat fancy stuff.
 
 ## Wat gebeurd er als er geen JavaScript toegepast wordt?
 
 De JavaScript die ik heb gebruikt is letterlijk voor de fancy stuff. 
 
-* Bij de input type date wordt er uitgerekend, wanneer de gebruiker bezig is met het invullen van de input type, hoe oud de gebruiker is en geeft dit weer. Dit is geen gemis als het er niet is, dan ziet de gebruiker gewoon de ingevulde datum.
+### Uitrekenen van de leeftijd
+
+Bij de input type date wordt er uitgerekend, wanneer de gebruiker bezig is met het invullen van de input type, hoe oud de gebruiker is en geeft dit weer. Dit is geen gemis als het er niet is, dan ziet de gebruiker gewoon de ingevulde datum.
 
 Frontend JavaScript
 ``` javascript
@@ -41,7 +43,9 @@ function submitBday(){
 
 <img width="360" alt="Schermafbeelding 2020-04-12 om 18 21 41" src="https://user-images.githubusercontent.com/59669604/79074055-7b3ce000-7cea-11ea-8b3f-6ae4e5ef0dad.png">
 
-* Wanneer de gebruiker een profielfoto uploadt, ziet de gebruiker direct een preview van de geuploade foto. Dit vind ik zelf toch wel belangrijk bij mijn jobstory. Voor gebruikers is dit hele prettige feedback. Indien er geen Frontend JavaScript is, kan dit opgelost worden door backend, die ook een preview kan geven van een afbeelding. Stel dat je dat ook weg laat, dan is het jammer, maar kan de foto alsnog geupload worden. De afbeelding wordt wel opgeslagen in de database, via Mongodb via Backend Node.js en je wanneer je je profiel te zien krijgt, zie je wel je ingevulde profielfoto terug.
+### Preview van de geuploade profielfoto
+
+Wanneer de gebruiker een profielfoto uploadt, ziet de gebruiker direct een preview van de geuploade foto. Dit vind ik zelf toch wel belangrijk bij mijn jobstory. Voor gebruikers is dit hele prettige feedback. Indien er geen Frontend JavaScript is, kan dit opgelost worden door backend, die ook een preview kan geven van een afbeelding. Stel dat je dat ook weg laat, dan is het jammer, maar kan de foto alsnog geupload worden. De afbeelding wordt wel opgeslagen in de database, via Mongodb via Backend Node.js en je wanneer je je profiel te zien krijgt, zie je wel je ingevulde profielfoto terug.
 
 **Met frontend JavaScript**
 
@@ -53,13 +57,11 @@ var loadFile = function(event) {
 };
 ``` 
 
-<img width="355" alt="Schermafbeelding 2020-04-12 om 18 23 33" src="https://user-images.githubusercontent.com/59669604/79074100-bc34f480-7cea-11ea-8ccd-6ddced5a01bd.png">
+Links met JavaScript, rechts zonder JavaScript:
 
-**Indien geen frontend JavaScript: **
+<img width="200" alt="Schermafbeelding 2020-04-12 om 18 23 33" src="https://user-images.githubusercontent.com/59669604/79074100-bc34f480-7cea-11ea-8ccd-6ddced5a01bd.png"><img width="300" alt="Schermafbeelding 2020-04-12 om 18 34 01" src="https://user-images.githubusercontent.com/59669604/79074359-344fea00-7cec-11ea-8bff-75d59ca44dc6.png">
 
-<img width="340" alt="Schermafbeelding 2020-04-12 om 18 34 01" src="https://user-images.githubusercontent.com/59669604/79074359-344fea00-7cec-11ea-8bff-75d59ca44dc6.png">
-
-* Het deleten van een formulier
+### Het deleten van een formulier
 
 Ik heb ervoor gezorgd dat je met JavaScript een ingevuld formulier met 1 knop leeg kan maken. Dit kan je eventueel ook met HTML doen, maar ik vond dit meer bij 'gedrag' passen, in plaats van 'structuur' waar HTML voor dient. En je kan het ook zonder reset button doen, dat zie je heel veel bij formulieren.
 
@@ -71,7 +73,7 @@ function resetForm(id_resetForm){
 
 <img width="361" alt="Schermafbeelding 2020-04-12 om 18 38 26" src="https://user-images.githubusercontent.com/59669604/79074468-e2f42a80-7cec-11ea-8e2d-648c5de3d179.png">
 
-* Button die een getal countered
+### Click button die een getal countered
 
 Dit is enkel een fancy element, maar heeft verder geen nut voor het registreren.
 
@@ -85,7 +87,7 @@ let clicked = 0;
 
 <img width="288" alt="Schermafbeelding 2020-04-12 om 17 24 45" src="https://user-images.githubusercontent.com/59669604/79074571-79285080-7ced-11ea-8295-806dc245df3f.png">
 
-* Alert box
+### Alert box
 
 Dit is ook enkel een fancy element, maar is niet perse nodig bij het registreren.
 
