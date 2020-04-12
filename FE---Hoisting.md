@@ -77,7 +77,40 @@ Probeer dus teveel te vermijden, tenzij je er een goede reden voor hebt om wel g
 
 ## Mijn jobstory
 
-Hoisting is iets wat automatisch gaat en dat betekent dat je er rekening mee moet houden dat dit gebeurd in je code.
+Hoisting is iets wat automatisch gaat en dat betekent dat je er rekening mee moet houden dat dit gebeurd in je code. Een voorbeeld van hoisting in mijn code, over wat er verkeerd kan gaan:
+
+``` javascript
+const myButton = document.getElementById("loveButton");
+const myText = document.getElementById("clickText");
+
+let clicked;
+
+myButton.addEventListener("click", function handleClick() {
+  clicked++;
+  myText.innerText = `Je hebt ${clicked} keer op mij geklikt!`;
+});
+
+let clicked = 0;
+// Uncaught SyntaxError: Identifier 'clicked' has already been declared
+```
+
+In dit voorbeeld hierboven maak ik eerst een variabele aan: `let clicked;`, dus de variabele wordt hier gedeclareerd. Vervolgens leest JavaScript de functie en daarna wordt er pas een waarde meegegeven aan `let clicked;`. Hierdoor kon JavaScript de waarde niet lezen toen hij de functie uit wilde voeren en kon hij de waarde dus niet invullen in de functie, waardoor het een error gaf.
+
+Hierdoor zou de code wel werken:
+
+``` javascript
+const myButton = document.getElementById("loveButton");
+const myText = document.getElementById("clickText");
+
+let clicked = 0;
+
+myButton.addEventListener("click", function handleClick() {
+  clicked++;
+  myText.innerText = `Je hebt ${clicked} keer op mij geklikt!`;
+});
+```
+
+Deze code werkt, omdat hier de variabele gedeclareerd en gedefinieerd wordt voordat de functie aangeroepen wordt. Daardoor kan de functie de variabele vinden.
 
 _Bronnen_
 * Afbeelding: https://poetsandquants.com/2018/01/24/average-gmat-scores-at-the-pq-top-50/
