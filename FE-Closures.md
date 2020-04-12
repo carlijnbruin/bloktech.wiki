@@ -126,33 +126,28 @@ Rainbow();
 
 Je hebt nu 1 counter aangemaakt. Maar stel dat je nu twee keer `Rainbow()`; onder de outer function zet, dan heb je twee counters aangemaakt! Dit komt dan in de memory te staan. Elke keer dat je de functie rainbow() aanroept, is er een nieuwe function unicorn() declared en defined. Hierdoor kan je ervoor zorgen dat function rainbow() niet aldoor hetzelfde doet en zich hetzelfde gedraagt, maar ook een keer anders, door het bv. andere parameters mee te geven. Elke keer als je dus een andere parameter meegeeft aan rainbow() reageert ie anders. 
 
+Nog een voorbeeld:
+
+``` javascript
+let countClicked = 0;
+
+myButton.addEventListener('click', function handleClick() {
+  countClicked++;
+  myText.innerText = `You clicked ${countClicked} times`;
+});
+```
+
 **Closure = a function being closed in another function. Je kan vanuit de functie de outerfunction variabelen gebruiken, niet andersom.**
 
 <img width="331" alt="Schermafbeelding 2020-03-20 om 12 31 10" src="https://user-images.githubusercontent.com/59669604/77159971-b3178580-6aa6-11ea-8020-6a9e45985ac3.png">
 
 ## Hoe zou ik Closure in mijn job story kunnen toepassen?
 
-``` javascript
-function sayHello(name) { 
-    let greeting = "Hallo, " + name + "!"; 
-    let sayName = function() {
-        var welcome = greeting + " Welkom!";
-        console.log(greeting); 
-    };
-    return sayName; 
-}
 
-const sayMyName = sayHello("Carlijn");
-sayMyName(); 
-const sayMyName = sayHello("Arnold");
-sayMyName();  
-const sayMyName = sayHello("Heleen");
-sayMyName(); 
 
-// Hallo, Carlijn. Welkom!
-// Hallo, Arnold. Welkom!
-// Hallo, Heleen. Welkom!
-```
+
+
+
 
 _Bron:_
  
@@ -160,4 +155,4 @@ _Bron:_
 * Web Dev Simplified. (2019). Learn Closures In 7 Minutes [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=3a0I8ICR1Vg
 * The Coding Train. (2015). 9.6: JavaScript Closure - p5.js Tutorial [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=-jysK0nlz7A
 * Matroesjka afbeelding: https://www.wish.com/product/5b6c91df3d9e2e12742ad80e?hide_login_modal=true&from_ad=goog_shopping&_display_country_code=NL&_force_currency_code=EUR&pid=googleadwords_int&c=%7BcampaignId%7D&ad_cid=5b6c91df3d9e2e12742ad80e&ad_cc=NL&ad_lang=NL&ad_curr=EUR&ad_price=9.00&campaign_id=8182633582&gclid=Cj0KCQjw-Mr0BRDyARIsAKEFbee3uiWQ6VOwkBQfbl9WPvdwRBWvcA5GeQyrujAPHF24UblTjZTTPpgaAgnuEALw_wcB&share=web
-
+* Pavlutin, D. (2019, 27 november). A Simple Explanation of JavaScript Closures. Geraadpleegd op 10 april 2020, van https://dmitripavlutin.com/simple-explanation-of-javascript-closures/
