@@ -96,6 +96,9 @@ EXAMPLE = 20;
 
 Wanneer ik een variabele voor veel dingen nodig heb en bijv. ook in functies, dan zou ik een global scope gaan gebruiken. In mijn geval heb ik niet veel global variables nodig, maar voornamelijk local scopes, omdat ik op elementen een functie zet en deze aanroep, die enkel nodig zijn voor dat ene element.
 
+Voorbeeld in mijn individuele project:
+
+
 
 _Bron:_
 * mmtuts. (2018a). 17: Let and Const Variables | JavaScript Block Scope and Function Scope | JavaScript Tutorial [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=aK_nuUAdr8E&list=TLPQMDcwNDIwMjA4GsLE2MSqTQ&index=2
