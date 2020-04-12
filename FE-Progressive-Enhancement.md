@@ -111,7 +111,10 @@ Daarnaast wordt de validatie gedaan door HTML door middel van de 'required' code
 
 <img width="788" alt="Schermafbeelding 2020-04-12 om 18 54 25" src="https://user-images.githubusercontent.com/59669604/79074862-16d04f80-7cef-11ea-89b8-4f0638f84e99.png">
 
+_bronnen:_
 
+* Afbeelding: https://medium.com/@lunamayjohansson/3-layers-of-progressive-enhancement-84ec77424694
+* Ontwikkelen met progressive enhancement · Fronteers. (z.d.). Geraadpleegd op 5 april 2020, van https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
 
 
 
