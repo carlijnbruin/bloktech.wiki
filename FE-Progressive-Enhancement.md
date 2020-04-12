@@ -103,7 +103,7 @@ Daarnaast kan je het nog wel persoonlijk maken voor de gebruiker, door middel va
 
 <img width="369" alt="Schermafbeelding 2020-04-12 om 18 33 41" src="https://user-images.githubusercontent.com/59669604/79074769-842fb080-7cee-11ea-9045-a9101c9fe1ce.png">
 
-Zonder JavaScript en CSS ziet het er zo uit, en werkt het nog volledig!:
+## Zonder JavaScript en CSS ziet het er zo uit, en werkt het nog volledig!:
 
 <img width="788" alt="Schermafbeelding 2020-04-12 om 18 54 25" src="https://user-images.githubusercontent.com/59669604/79074862-16d04f80-7cef-11ea-89b8-4f0638f84e99.png">
 
