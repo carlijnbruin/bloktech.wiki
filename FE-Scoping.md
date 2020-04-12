@@ -98,6 +98,19 @@ Wanneer ik een variabele voor veel dingen nodig heb en bijv. ook in functies, da
 
 Voorbeeld in mijn individuele project:
 
+``` javascript
+// bron: https://stackoverflow.com/questions/21336881/how-to-get-the-age-from-input-type-date-using-html-js
+
+function submitBday(){
+  var stringDate = "Jouw verjaardag is op: ";
+  var bdateInput = document.getElementById('bday').value;
+  var bday = +new Date(bdateInput);
+  stringDate += bdateInput + ", jij bent " + ~~ ((Date.now() - bday) / (31557600000)) + ".";
+  var theBday = document.getElementById('resultBday');
+  theBday.innerHTML = stringDate;
+};
+```
+Hierbij gebruik ik local variables, omdat ik ze daarbuiten niet meer nodig heb, maar enkel bij de input type = date. Daardoor heeft het geen zin voor mij om bv. de var stringDate als global scope in mijn code te plaatsen, maar is local goed.
 
 
 _Bron:_
