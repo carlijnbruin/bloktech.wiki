@@ -73,6 +73,10 @@ Probeer dus teveel te vermijden, tenzij je er een goede reden voor hebt om wel g
 
 * Je kan overal vanuit de code, de juiste variabele en functies gebruiken.
 
+## Mijn jobstory
+
+Hoisting is iets wat automatisch gaat en dat betekent dat je er rekening mee moet houden dat dit gebeurd in je code.
+
 _Bronnen_
 * Afbeelding: https://poetsandquants.com/2018/01/24/average-gmat-scores-at-the-pq-top-50/
 * mmtuts. (2018). 18: Hoisting in JavaScript Explained | What is Hoisting in JavaScript | JavaScript Tutorial [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=ppMlvGMT2qE
