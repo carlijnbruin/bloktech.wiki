@@ -1,6 +1,6 @@
 <img width="688" alt="Schermafbeelding 2020-04-12 om 15 19 08" src="https://user-images.githubusercontent.com/59669604/79069754-fbeee280-7cd0-11ea-9803-3410611842f8.png">
 
-# Context
+# Context :sparkles: 
 
 Context gaat over de ‘this’ method. This staat voor het object dat de huidige functie uitvoert. Als een functie, onderdeel is van een object, heet het een method. Als het method een onderdeel is van een object, refereert het naar het object zelf. 
 Als een functie niet in een object staat, dan refereert het naar een global object, wat een window object is in browsers, en global in Node.
