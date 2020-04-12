@@ -134,19 +134,19 @@ Je hebt nu 1 counter aangemaakt. Maar stel dat je nu twee keer `Rainbow()`; onde
 
 ``` javascript
 function sayHello(name) { 
-    var greeting = "Hallo, " + name + "!"; 
-    var sayName = function() {
+    let greeting = "Hallo, " + name + "!"; 
+    let sayName = function() {
         var welcome = greeting + " Welkom!";
         console.log(greeting); 
     };
     return sayName; 
 }
 
-var sayMyName = sayHello("Carlijn");
+const sayMyName = sayHello("Carlijn");
 sayMyName(); 
-var sayMyName = sayHello("Arnold");
+const sayMyName = sayHello("Arnold");
 sayMyName();  
-var sayMyName = sayHello("Heleen");
+const sayMyName = sayHello("Heleen");
 sayMyName(); 
 
 // Hallo, Carlijn. Welkom!
