@@ -55,11 +55,11 @@ printName()
 // Arnold Heleen
 ```
 
-
 Dit is een manier hoe je closures kan gebruiken, maar is niet de meest useful manier. De meest useful manier van closures is **een functie in een functie**.
 
 **Voorbeeld:**
 
+```
 Function outerFunction(outerVariable) {
 	Const outer2 = ‘Hi’
 	Return function innerFunction(innerVariable) {
@@ -98,6 +98,7 @@ Door `dir`, kan je goed zien dat er een closure in de function zit, het geeft je
 
 **Voorbeeld van wat niet werkt:**
 
+```
 Function rainbow(){
 	Unicorn();
 	Function Unicorn(){
