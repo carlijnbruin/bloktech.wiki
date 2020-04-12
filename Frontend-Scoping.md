@@ -95,7 +95,7 @@ _Voorbeeld:_
 
 * Neemt meer space in van de browser, more resource heavy. Bij local scopes heb je enkel die bepaalde ruimte van de function nodig, wanneer de functie aangeroepen wordt, van alles wat daarin staat = less recource heavy.
 
-_Bron: _
+_Bron:_
 * mmtuts. (2018a). 17: Let and Const Variables | JavaScript Block Scope and Function Scope | JavaScript Tutorial [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=aK_nuUAdr8E&list=TLPQMDcwNDIwMjA4GsLE2MSqTQ&index=2
 * mmtuts. (2018a). 16: JavaScript Scopes | Local Scope and Global Scope in JavaScript | JavaScript Tutorial | mmtuts [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=hTU1OSbnov8&t=1s
 * Afbeelding: https://medium.com/better-programming/under-observation-variable-scoping-and-how-it-affects-your-program-9bcdf1b870f1
