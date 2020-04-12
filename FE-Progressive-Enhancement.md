@@ -1,3 +1,5 @@
+<img width="678" alt="Schermafbeelding 2020-04-12 om 19 20 00" src="https://user-images.githubusercontent.com/59669604/79075383-cf4bc280-7cf2-11ea-989d-b97c331d5add.png">
+
 # Progressive Enhancement
 
 ## Wat is progressive Enhancement?
@@ -102,6 +104,8 @@ Bijvoorbeeld deze image in het input field, die aangeeft dat je het vak goed heb
 Daarnaast kan je het nog wel persoonlijk maken voor de gebruiker, door middel van backend, door bijvoorbeeld de ingevulde username mee te nemen en te renderen om de voornaam pagina.
 
 <img width="369" alt="Schermafbeelding 2020-04-12 om 18 33 41" src="https://user-images.githubusercontent.com/59669604/79074769-842fb080-7cee-11ea-9045-a9101c9fe1ce.png">
+
+Daarnaast wordt de validatie gedaan door HTML door middel van de 'required' code te plaatsen in de input types. Hierdoor moet de gebruiker iets invullen en kan je ook nog instellen waar het minimaal aan moet voldoen. Indien de gebruiker dat niet doet, dan komt er te staan dat je nog iets in moet vullen! Anders kan je niet verder.
 
 ## Zonder JavaScript en CSS ziet het er zo uit, en werkt het nog volledig!:
 
