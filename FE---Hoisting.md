@@ -8,7 +8,7 @@ Hoisting gebeurd automatisch en dat komt omdat JavaScript eigenlijk 2 keer door 
 
 _Voorbeeld:_
 
-``` ruby
+``` javascript
 Var a = “first”;
 Var b = “second”;
 Var c = “third”;
@@ -18,7 +18,7 @@ Dus hij pakt var a, b en c uit de code en voordat hij iets laat zien in de brows
 
 _Als je bv dit doet: _
 
-``` ruby
+``` javascript
 Var a = “first”;
 Var b = “second”;
 Var c = “third”;
@@ -33,7 +33,7 @@ Dan krijg je undefined, omdat hij var d niet kan vinden en er geen value in zit.
 
 _Indien je dit bv doet, doet hij het wel goed:_
 
-``` ruby
+``` javascript
 Var a = “first”;
 Var b = “second”;
 Var c = “third”;
@@ -51,7 +51,7 @@ Dit komt door hoisting.
 
 _Voorbeeld:_
 
-``` ruby
+``` javascript
 Console.log(example());
 
 Function example(){
@@ -63,7 +63,7 @@ Function example(){
 
 In dit geval kan het dus wel, dat hij 10 teruggeeft! Dit komt omdat hij de function uit de code haalt en het boven in de file/browser plaatst, zodat je het op elke plaats in de code kan gebruiken, omdat het gehoisted is.
 
-**Nadelen hoisting:**
+## Nadelen hoisting:
 
 * Als je teveel code hoist, kan het space opnemen van de browser (net zoals bij global scopes het geval is, daarbij kan je ook overal bij de code komen), voordat de gebruiker daadwerkelijk content in de browser ziet. Waardoor het iets langer kan duren voordat de gebruiker de content daadwerkelijk ziet. Om deze reden wil je niet (teveel) code hoisten als je een hele lange code hebt, tenzij je er een goede reden voor hebt. 
 
@@ -71,7 +71,7 @@ Probeer dus teveel te vermijden, tenzij je er een goede reden voor hebt om wel g
 
 - Don’t declare variables outside of functions (global scopes), maar plaats ze binnen functies.
 
-**Voordelen hoisting**
+## Voordelen hoisting
 
 * Je kan overal vanuit de code, de juiste variabele en functies gebruiken.
 
