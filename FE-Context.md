@@ -1,3 +1,5 @@
+<img width="688" alt="Schermafbeelding 2020-04-12 om 15 19 08" src="https://user-images.githubusercontent.com/59669604/79069754-fbeee280-7cd0-11ea-9803-3410611842f8.png">
+
 # Context
 
 Context gaat over de ‘this’ method. This staat voor het object dat de huidige functie uitvoert. Als een functie, onderdeel is van een object, heet het een method. Als het method een onderdeel is van een object, refereert het naar het object zelf. 
@@ -84,3 +86,7 @@ Context is dus gerelateerd aan objecten en het refereert naar een object waar ee
 Een voorbeeld die ik zelf heb gemaakt is, doe toepasbaar is op mijn jobstory:
 
 <img width="1280" alt="Schermafbeelding 2020-04-12 om 14 03 19" src="https://user-images.githubusercontent.com/59669604/79068385-cba24680-7cc6-11ea-8d9d-4375b7e71918.png">
+
+_Bronnen:_
+
+*Object-oriented JavaScript for beginners. (2020, 21 februari). Geraadpleegd op 5 april 2020, van https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS
